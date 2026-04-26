@@ -1,0 +1,161 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: #1a1a1a;
+  background: linear-gradient(145deg, #f7f7f5 0%, #ecebe8 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.todo-card {
+  width: min(680px, 100%);
+  background: #ffffff;
+  border: 1px solid #e8e7e4;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.kicker {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #7a766f;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.subtext {
+  margin: 0 0 20px;
+  color: #6d6961;
+}
+
+.todo-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.todo-form input {
+  flex: 1;
+  border: 1px solid #d8d6d1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.todo-form button {
+  background: #1f2329;
+  color: #fff;
+}
+
+.todo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.todo-item {
+  border: 1px solid #eceae6;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.todo-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-main span {
+  overflow-wrap: anywhere;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #8a857d;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ghost {
+  background: #f5f4f2;
+  color: #333;
+}
+
+.danger {
+  background: #fff2f0;
+  color: #ab2e1d;
+}
+
+.edit-input {
+  width: 100%;
+  border: 1px solid #d8d6d1;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.empty {
+  margin: 8px 0;
+  color: #6d6961;
+}
+
+.error {
+  margin: 8px 0;
+  color: #ab2e1d;
+}
+
+@media (max-width: 640px) {
+  .todo-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .todo-form {
+    flex-direction: column;
+  }
+
+  .todo-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .todo-actions {
+    justify-content: flex-end;
+  }
+}
